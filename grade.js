@@ -1,4 +1,9 @@
-const score = 85;
+const score = -5;
+if(score > 100 || score < 0){
+    console.log("Number is not valid");
+    return 0;
+}
+
 if(score >= 80){
     console.log("A");
 }else if(score < 80 && score >= 70){
@@ -10,3 +15,5 @@ if(score >= 80){
 }else{
     console.log("F");
 }
+
+return 0;
