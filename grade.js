@@ -1,5 +1,5 @@
-const score = -5;
-if(score > 100 || score < 0){
+const score = 50;
+if(score > 100 || score < 0 || typeof score !== "number"){
     console.log("Number is not valid");
     return 0;
 }
