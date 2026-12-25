@@ -25,12 +25,8 @@ function changeStatus(list, company, newStatus){
     return false;
 }
 
-function describe(app){
-    const describe = []
-    for(const a of app){
-        describe.push(`${a.company} - ${a.position} (${a.status})`);
-    }
-    return describe;
+function describe(app) {
+  return `${app.company} - ${app.position} (${app.status})`;
 }
 
 function filterByStatus(list, status){
@@ -65,4 +61,4 @@ function getCompanies(list){
 // // { applied: 0, interview: 0, offer: 0, rejected: 0 }
 
 console.log(getCompanies(applications));
-console.log(describe(filterByStatus(applications, "offer")));
+console.log(filterByStatus(applications, "offer").map(describe));
