@@ -11,9 +11,31 @@ const applications = [
   { company: "Agoda", position: "Full Stack Intern", status: "rejected"}
 ];
 
+function addApplication(list, company, position){
+    list.push({company: company, position: position, status: "applied"});
+}
+
+function changeStatus(list, company, newStatus){
+    for(find of list){
+        if(company == find.company){
+            find.status = newStatus;
+            return true;
+        }
+    }
+    return false;
+}
+
 function describe(app){
     return `${app.company} - ${app.position} (${app.status})`;
 }
-for(a of applications){
-    console.log(describe(a));
-}
+
+// for(const a of applications){
+//     console.log(describe(a));
+// }
+
+addApplication(applications, "Red Panda", "Backend Intern");
+console.log(applications.length);                            // 11
+console.log(changeStatus(applications, "Agoda", "interview")); // true
+console.log(applications[9].status);                         // interview
+console.log(changeStatus(applications, "ไม่มีจริง", "offer"));   // false
+console.log(changeStatus([], "Agoda", "offer"));             // false
