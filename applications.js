@@ -33,7 +33,7 @@ function filterByStatus(list, status){
     const count = [];
     for(const app of list){
         if(app.status === status){
-            count.push(status);
+            count.push(app);
         }
     }
     return count;
@@ -42,15 +42,7 @@ function filterByStatus(list, status){
 function countByStatus(list){
     const count = {applied: 0, interview: 0, offer: 0, rejected: 0};
     for(const app of list){
-        if(app.status === "applied"){
-            count.applied += 1;
-        }else if(app.status === "interview"){
-            count.interview += 1;
-        }else if(app.status === "offer"){
-            count.offer += 1;
-        }else{
-            count.rejected += 1;
-        }
+        count[app.status] += 1;
     }
     return count;
 }
