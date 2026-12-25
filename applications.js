@@ -59,24 +59,17 @@ function countByStatus(list){
 //     console.log(describe(a));
 // }
 
-// addApplication(applications, "Red Panda", "Backend Intern");
-// console.log(applications.length);                            // 11
-// console.log(changeStatus(applications, "Agoda", "interview")); // true
-// console.log(applications[9].status);                         // interview
-// console.log(changeStatus(applications, "ไม่มีจริง", "offer"));   // false
-// console.log(changeStatus([], "Agoda", "offer"));             // false
+addApplication(applications, "Red Panda", "Backend Intern");
+console.log(applications.length);                            // 11
+console.log(changeStatus(applications, "Agoda", "interview")); // true
+console.log(applications[9].status);                         // interview
+console.log(changeStatus(applications, "ไม่มีจริง", "offer"));   // false
+console.log(changeStatus([], "Agoda", "offer"));             // false
 
-// console.log(filterByStatus(applications, "offer").length); // 2
-// console.log(applications.length);                          // 11 เท่าเดิม
-// console.log(filterByStatus([], "offer"));                  // []
-// console.log(countByStatus(applications));
-// // { applied: 4, interview: 3, offer: 2, rejected: 2 }
-// console.log(countByStatus([]));
-// // { applied: 0, interview: 0, offer: 0, rejected: 0 }
-
-const offers = filterByStatus(applications, "offer");
-offers[0].status = "rejected";
-console.log(applications[3].status); // ?
-
-offers.push({ company: "Test", position: "Test", status: "offer" });
-console.log(applications.length);    // ?
+console.log(filterByStatus(applications, "offer").length); // 2
+console.log(applications.length);                          // 11 เท่าเดิม
+console.log(filterByStatus([], "offer"));                  // []
+console.log(countByStatus(applications));
+// { applied: 4, interview: 3, offer: 2, rejected: 2 }
+console.log(countByStatus([]));
+// { applied: 0, interview: 0, offer: 0, rejected: 0 }
