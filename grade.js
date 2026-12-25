@@ -1,19 +1,17 @@
-const score = 50;
-if(score > 100 || score < 0 || typeof score !== "number"){
-    console.log("Number is not valid");
-    return 0;
+function toGrade(score){
+    if(score < 0 || score > 100 || typeof(score) !== "number"){
+        return "Number is invalid";
+    }
+    if(score >= 80){
+        return "A";
+    }else if(score >= 70){
+        return "B";
+    }else if(score >= 60){
+        return "C";
+    }else if(score >= 50){
+        return "D";
+    }else return "F";
 }
 
-if(score >= 80){
-    console.log("A");
-}else if(score >= 70){
-    console.log("B");
-}else if(score < 70 && score >= 60){
-    console.log("C");
-}else if(score < 60 && score >= 50){
-    console.log("D");
-}else{
-    console.log("F");
-}
-
-return 0;
+const result = toGrade(70);
+console.log(result);
